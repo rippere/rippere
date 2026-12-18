@@ -1,50 +1,46 @@
-# Benjamin Rippere
+# Ben Rippere
 
-**Behavioral science → intelligent systems.** Psychology researcher and AI builder at Washington State University. Neuroscience research into dopamine and reward circuits informs how I design AI that models — and predicts — human decision-making and attention.
+**I design around how decisions actually get made, by people and by models.**
 
-🔭 **Currently building in public:** [TRIBE v2](https://github.com/rippere/tribe-v2) — scoring short-form video by *predicted brain response*, with a pre-registered validation study to test whether the neural signal actually beats strong content baselines.
+AI Solutions Developer at **Betson Enterprises** (June 2026 – present). B.S. Psychology, Minor in
+Entrepreneurship, Washington State University, May 2027. Looking for full-time AI engineering and
+forward-deployed roles from mid-2027.
 
-## What I build
+## Now: implementation at Betson
 
-**Neural Content Intelligence** — [TRIBE v2](https://github.com/rippere/tribe-v2) scores video by predicted cortical attention (fMRI-trained), then *honestly tests itself*: a pre-registered incremental-validity study with negative controls and creator-grouped cross-validation. The science is the spine, not the garnish.
+Betson sells arcade and amusement equipment nationally. Every deal started with one question,
+*how many games fit in this room?*, and only a person with CAD open could answer it. When that
+person left, the process had no documentation.
 
-**Decision Intelligence** — AI systems that don't just answer questions, but surface blind spots. Executive Mind Matrix deploys adversarial agent dialectics (Entrepreneur vs. Quant vs. Auditor) so organizations get risk-adjusted recommendations instead of single-model outputs.
+I rebuilt it as two products. The first is a **floor planner** that takes a room from measurement to a
+customer-ready layout in a browser, with a confidence grade and its reasons written on every output.
+It works offline, on a phone, in an empty building. The second is a **gameroom twin** that keeps a
+record of each installed floor, machine by machine. I am also building the delivery pipeline these
+products ship through, on Betson's Azure. That code belongs to Betson and stays private. The way I
+run delivery is public, below.
 
-**Agentic Infrastructure** — Alfred is a self-hosted butler that runs ambient workflows without prompting. Continuous inbox processing, vault health sweeps, knowledge graph maintenance. You set it up, then stop thinking about it.
+## How I ship
 
-**AI-native CRM** — NovaCRM ingests communications from Gmail and Slack, scores leads semantically using pgvector, transcribes calls via Whisper, and surfaces deal health signals before they show up in manual review.
+**[rippere/.github](https://github.com/rippere/.github)**: one pipeline for every repo I own.
+Reusable CI, a full-history secret scan, workflow security audits, actions pinned to commit SHAs,
+and a single ruleset. Every change reaches the default branch through a PR, and the PR merges only
+after a green `gate` check.
 
-## Projects
+## Selected work
 
-| Project | Description | Stack |
-|---|---|---|
-| [TRIBE v2](https://github.com/rippere/tribe-v2) | Neural content intelligence — video scoring by predicted brain response, with a pre-registered validation protocol | Python · FastAPI · Next.js · RunPod GPU · Docker |
-| [Executive Mind Matrix](https://github.com/rippere/executive-mind-matrix) | Adversarial agent decision intelligence platform | Python · FastAPI · Anthropic · Notion · Docker · Railway |
-| [NovaCRM](https://github.com/rippere/crm-agentic) | AI-native CRM with autonomous communication ingestion | TypeScript · Next.js · FastAPI · pgvector · Celery |
-| [Alfred](https://github.com/rippere/alfred) | Ambient agentic butler for self-hosted knowledge ops | Python · Temporal · Obsidian · Claude |
-| [Memecoin Sentiment Analyzer](https://github.com/rippere/Memecoin-Sentiment-Analyzer) | Correlating social media hype signals with meme coin price action | Python · VADER · Reddit API · TikTok |
+| Project | What it is |
+|---|---|
+| [tribe-social](https://github.com/rippere/tribe-social) | Does a brain-encoding model predict short-form video engagement? The scoring pipeline plus a pre-registered study built to say no if the answer is no. |
+| [alfred-v2](https://github.com/rippere/alfred-v2) | Self-hosted memory and retrieval for my own work: a LanceDB vault, an MCP query API, and background workers that keep it clean. |
+| [sector-flow-analyzer](https://github.com/rippere/sector-flow-analyzer) | ETF sector-rotation signals from public fund-flow data, streamed over WebSocket. Decision support only, no order execution. |
+| [coug-receipts](https://github.com/rippere/coug-receipts) | Reads a team's notes and task list and names the three things likely to go wrong this week, each with an owner, a date and a quote from the source. |
+| [novacrm](https://github.com/rippere/novacrm) | A CRM that turns Gmail and Slack into a ranked follow-up list. It also serves as the task queue my own tooling runs on. |
 
 ## Stack
 
-```
-Languages    Python · TypeScript · SQL
-Backend      FastAPI · Celery · Redis · Postgres + pgvector
-Frontend     Next.js (App Router)
-AI/ML        Anthropic Claude · Whisper · fMRI/BOLD modeling · NumPy · SciPy
-Infra        Docker · Railway · RunPod · GitHub Actions
-```
+Python · FastAPI · TypeScript · Postgres / pgvector · LanceDB · Docker · Azure · GitHub Actions ·
+local LLM serving
 
-## Background
+## Contact
 
-- Neuroscience Research Assistant at WSU — studying dopamine circuit interactions and reward system mechanics
-- Founder & VP, Triangle Fraternity WSU — scaled from 5 to 60+ members; built decision infrastructure on Executive Mind Matrix
-- BS Psychology + Entrepreneurship minor, 3.5 GPA, President's Honor Roll
-
-## Connect
-
-- 🌐 Website — [www.riphere.com](https://www.riphere.com)
-- 💼 LinkedIn — [benjamin-rippere](https://www.linkedin.com/in/benjamin-rippere/)
-- 🐦 X / Twitter — [@rrippere](https://x.com/rrippere)
-- ✉️ [ben@riphere.com](mailto:ben@riphere.com)
-
-<sub>Building at the intersection of neuroscience, AI, and honest measurement. Follow along — most of my work ships in public.</sub>
+[riphere.com](https://www.riphere.com) · [LinkedIn](https://www.linkedin.com/in/benjamin-rippere/) · ben@riphere.com
