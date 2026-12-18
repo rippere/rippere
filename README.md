@@ -38,8 +38,14 @@ after a green `gate` check.
 
 ## Stack
 
-Python · FastAPI · TypeScript · Postgres / pgvector · LanceDB · Docker · Azure · GitHub Actions ·
-local LLM serving
+| Area | Tools |
+|---|---|
+| Languages | Python · TypeScript · JavaScript · SQL · Bash · Rust (boxwatch: a systems daemon on NVML and /proc, publishing soon) |
+| Backend | FastAPI · Pydantic · SQLAlchemy / Alembic · Celery + Redis · WebSockets |
+| Frontend | Next.js · React · Tailwind · Recharts · three.js · plain JS where it has to run offline for years |
+| AI / ML | Anthropic SDK · MCP servers · Whisper · sentence-transformers · scikit-learn · LanceDB · pgvector · self-hosted LLM serving (DGX Spark) |
+| Data / infra | Postgres · Supabase · Docker · systemd · Azure (Static Web Apps, Entra ID, Container Apps) · Railway · RunPod · Tailscale |
+| Testing / delivery | pytest · Playwright · Vitest · GitHub Actions |
 
 ## Contact
 
