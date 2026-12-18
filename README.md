@@ -40,7 +40,7 @@ after a green `gate` check.
 
 | Area | Tools |
 |---|---|
-| Languages | Python · TypeScript · JavaScript · SQL · Bash · Rust (boxwatch: a systems daemon on NVML and /proc, publishing soon) |
+| Languages | Python · TypeScript · JavaScript · SQL · Bash · Rust ([boxwatch](https://github.com/rippere/boxwatch): a systems daemon on NVML and /proc) |
 | Backend | FastAPI · Pydantic · SQLAlchemy / Alembic · Celery + Redis · WebSockets |
 | Frontend | Next.js · React · Tailwind · Recharts · three.js · plain JS where it has to run offline for years |
 | AI / ML | Anthropic SDK · MCP servers · Whisper · sentence-transformers · scikit-learn · LanceDB · pgvector · self-hosted LLM serving (DGX Spark) |
