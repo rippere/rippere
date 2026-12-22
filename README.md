@@ -34,7 +34,7 @@ after a green `gate` check.
 | [alfred-v2](https://github.com/rippere/alfred-v2) | Self-hosted memory and retrieval for my own work: a LanceDB vault, an MCP query API, and background workers that keep it clean. |
 | [sector-flow-analyzer](https://github.com/rippere/sector-flow-analyzer) | ETF sector-rotation signals from public fund-flow data, streamed over WebSocket. Decision support only, no order execution. *Complete.* |
 | [coug-receipts](https://github.com/rippere/coug-receipts) | Coug AI Build Challenge 2026 entry. Reads a team's notes and task list and names the three things likely to go wrong this week, each with an owner, a date and a quote from the source. |
-| [novacrm](https://github.com/rippere/novacrm) | A CRM that turns Gmail and Slack into a ranked follow-up list; nothing sends without a person's approval. [Live](https://app.riphere.com/), used by a second department. Code private. |
+| [novacrm](https://github.com/rippere/novacrm) | A CRM that turns Gmail and Slack into a ranked follow-up list; nothing sends without a person's approval. [Live](https://app.riphere.com/); ran a paid pilot with a second Betson department. Code private. |
 
 ## Stack
 
